@@ -16,7 +16,7 @@ Hi, I'm Gonzalo Liberatori! 👋
 	
 - 🌱 Bachelor's Degree in Information Systems student passionate about programming.
 - :technologist: Results-oriented, detail-focused, and committed to code quality.
-- :gear: Results-oriented, with strong attention to detail and a constant focus on code quality.
+- :gear: Detail-focused and committed to writing high-quality, result-driven code.
 - :nerd_face: Curious and self-taught, always learning new technologies.
 - 💬 Team player with clear communication and problem-solving mindset.
 - :thinking: Open to new opportunities to grow and make an impact.
