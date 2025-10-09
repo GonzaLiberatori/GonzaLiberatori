@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">
+Hi, I'm Gonzalo Liberatori!
+	<a href="https://github.com/Bouaskaoun" target="_self">
+		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
+	</a>
+</h1>
 
-<!--
-**GonzaLiberatori/GonzaLiberatori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align='center'>
+<img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=75&lines=Software+Engineer;Backend+Developer">
+</p>
 
-Here are some ideas to get you started:
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+
+<br>
+
+
+- 🌱 Bachelor's Degree in Information Systems student passionate about programming.
+- :technologist: Results-oriented, detail-focused, and committed to code quality.
+- :gear: Results-oriented, with strong attention to detail and a constant focus on code quality.
+- :nerd_face: Curious and self-taught, always learning new technologies.
+- 💬 Team player with clear communication and problem-solving mindset.
+- :thinking: Open to new opportunities to grow and make an impact.
+<br>
