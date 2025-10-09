@@ -40,9 +40,9 @@ Hi, I'm Gonzalo Liberatori!
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 
-<div align="center">
-<h2 align="center" style="margin: 5px 10px;">Github stats:</h2> 
+
+## Github stats:
 
 [![](https://github-readme-stats.vercel.app/api?username=GonzaLiberatori&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/GonzaLiberatori)
 [![](https://github-readme-streak-stats.herokuapp.com/?user=GonzaLiberatori&theme=material-palenight)](https://github.com/GonzaLiberatori)
-</div>
+
