@@ -1,5 +1,5 @@
 <h1 align="center">
-Hi, I'm Gonzalo Liberatori! 
+Hi, I'm Gonzalo Liberatori
 
 </h1>
 
