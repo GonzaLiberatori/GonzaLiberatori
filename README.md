@@ -7,21 +7,23 @@ Hi, I'm Gonzalo Liberatori!
 
 <br>
 <div align="center">
-
+	
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
-
 <div>
+	
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
 <br>
-
-
+<div align="left">
+	
 - 🌱 Bachelor's Degree in Information Systems student passionate about programming.
 - :technologist: Results-oriented, detail-focused, and committed to code quality.
 - :gear: Results-oriented, with strong attention to detail and a constant focus on code quality.
 - :nerd_face: Curious and self-taught, always learning new technologies.
 - 💬 Team player with clear communication and problem-solving mindset.
 - :thinking: Open to new opportunities to grow and make an impact.
+<div>
+
 <br>
 
 <div align="center">
